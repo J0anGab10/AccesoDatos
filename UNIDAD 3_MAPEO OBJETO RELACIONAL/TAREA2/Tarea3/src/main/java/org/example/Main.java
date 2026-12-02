@@ -45,10 +45,8 @@ public class Main {
 
         // ---------- 3. CONSULTAR todas las llamadas ----------
         List<LlamadasEmitida> lista = em.createQuery(
-                "SELECT l FROM LlamadasEmitida l", LlamadasEmitida.class).getResultList();
+                "SELECT l FROM Cliente l", LlamadasEmitida.class).getResultList();
         // TODO: recorre la lista y muestra cada llamada por consola
-
-        System.out.println("<--- Todas las llamadas ( " + lista.size() + " ) -->");
         for (LlamadasEmitida l : lista) {
             System.out.println(l);
         }
