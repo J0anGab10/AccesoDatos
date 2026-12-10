@@ -62,7 +62,7 @@ public class ConsultaSELECT {
         System.err.println("--- Se ha producido un error SQL ---");
         System.err.println("Mensaje: " + e.getMessage());
         System.err.println("Estado SQL: " + e.getSQLState());
-        System.err.println("Código de error del proveedor: " + e.getErrorCode());
+        System.err.println("Código de error del proveedor: " + e.getErrorCode());g
         System.err.println("------------------------------------");
     }
 }

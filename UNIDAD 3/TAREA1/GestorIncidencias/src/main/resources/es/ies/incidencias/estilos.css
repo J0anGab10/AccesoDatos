@@ -1,0 +1,27 @@
+/* Estilos de accesibilidad y foco por teclado */
+.root:focused,
+.control:focused,
+.button:focused,
+.text-field:focused,
+.text-area:focused,
+.combo-box:focused,
+.radio-button:focused,
+.menu-bar:focused {
+    -fx-border-color: #005fcc;
+    -fx-border-width: 2px;
+    -fx-border-radius: 3px;
+}
+
+/* Estilo visual para campos con error de validacion */
+.campo-error {
+    -fx-border-color: #dc3545;
+    -fx-border-width: 2px;
+    -fx-border-radius: 3px;
+    -fx-background-color: #fff5f5;
+}
+
+.campo-error:focused {
+    -fx-border-color: #a71d2a;
+    -fx-border-width: 2.5px;
+    -fx-background-color: #fff5f5;
+}
